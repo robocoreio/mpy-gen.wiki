@@ -39,4 +39,4 @@ Commands:
     * ...
     * [optional] argument type N
 
-  [[Specyfing arguments|arguments]]
+  [[Defining methods|defining-methods]]
