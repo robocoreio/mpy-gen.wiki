@@ -12,6 +12,15 @@ Currently, custom types are returned via reference, and passed via value.
 
 When returning custom type a '&' must be added at the end of the type. Eg. `method:MyType&:getSth`
 
+**Buffer type**
+
+Buffer type is a way to pass mutable arrays of elements to and out of a method. Examples are shown below.
+
+Buffer types have one of directions:
+- in - data are passed to the native function
+- out - data are passed from the native function to the script
+- inout - data are passed in both directions.
+
 **Example methods definitions**
 
 Method with no arguments and no return value
@@ -39,3 +48,24 @@ Method with one mandatory argument and one optional.
 
 C++ file: `void Class::setPower(int power, int direction = 0)`  
 Exports file: `method:void:setPower:int:[int]`
+
+***
+
+Method with one in-buffer type.
+
+C++ file: `void Class::setData(const uint8_t* data, int len)`  
+Exports file: `method:void:setData:buffer[byte,in]`
+
+***
+
+Method with one normal argument and one out-buffer type.
+
+C++ file: `void Class::getBufferData(int index, uint8_t* data, int len)`  
+Exports file: `method:void:getBufferData:int:buffer[byte,out]`
+
+***
+
+Method with one inout-buffer type.
+
+C++ file: `void Class::processData(uint8_t* data, int len)`  
+Exports file: `method:void:processData:buffer[byte,inout]`
