@@ -4,6 +4,15 @@ Currently, mpy-gen supports the following types:
 - byte
 - float
 - buffer
+- custom types
+
+**Custom types**
+
+Currently, custom types are returned via reference, and passed via value.
+
+When returning custom type a '&' must be added at the end of the type. Eg. `method:MyType&:getSth`
+
+**Example methods definitions**
 
 Method with no arguments and no return value
 
