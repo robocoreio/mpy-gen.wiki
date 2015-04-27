@@ -1,3 +1,10 @@
+Currently, mpy-gen supports the following types:
+- int
+- bool
+- byte
+- float
+- buffer
+
 Method with no arguments and no return value
 
 C++ file: `void Class::reset()`  
