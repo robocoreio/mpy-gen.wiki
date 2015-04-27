@@ -1,25 +1,25 @@
 Method with no arguments and no return value
 
-Exports file: `method:void:reset`  
-C++ file: `void Class::reset()`
+C++ file: `void Class::reset()`  
+Exports file: `method:void:reset`
 
 ***
 
 Method with return value
 
-Exports file: `method:int:getState`  
-C++ file: `int Class::getState()`
+C++ file: `int Class::getState()`  
+Exports file: `method:int:getState`
 
 ***
 
 Method with return value and one argument
 
-Exports file: `method:int:getValue:int`  
-C++ file: `int Class::getValue(int idx)`
+C++ file: `int Class::getValue(int idx)`  
+Exports file: `method:int:getValue:int`
 
 ***
 
 Method with one mandatory argument and one optional.
 
-Exports file: `method:void:setPower:int:[int]`  
-C++ file: `void Class::setPower(int power, int direction = 0)`
+C++ file: `void Class::setPower(int power, int direction = 0)`  
+Exports file: `method:void:setPower:int:[int]`
