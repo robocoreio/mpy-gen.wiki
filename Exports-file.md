@@ -35,6 +35,8 @@ Commands:
   arguments:
     * return type
     * name
-    * [optional] argument1
+    * [optional] argument type 1
     * ...
-    * [optional] argumentN
+    * [optional] argument type N
+
+  [[Specyfing arguments|arguments]]
