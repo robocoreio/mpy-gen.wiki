@@ -4,6 +4,8 @@ Example file:
 
 ````
 name:myproject
+include:myproject.h
+namespace:MyProject
 num:0x00100000
 
 global:MyClass:class1
@@ -29,6 +31,14 @@ Commands:
 * **num** - defines base address of generated strings enum. This value must be unique in whole project. This command is mandatory
   arguments:
     * num
+
+* **include** - adds a file to be included via `#include` statement in generated cpp file.
+  arguments:
+    * file_name
+
+* **namespace** - adds a namespace to be used via `using namespace` statement in generated cpp file.
+  arguments:
+    * namespace
 
 * **global** - defines new global variable  
   arguments:
