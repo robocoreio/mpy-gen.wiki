@@ -17,9 +17,9 @@ Buffer type has one of directions:
 
 **Custom types**
 
-Currently, custom types are returned via reference, and passed via value.
+Custom types are returned and passed via reference.
 
-When returning custom type a '&' must be added at the end of the type. Eg. `method:MyType&:getSth`
+When using a custom type a '&' must be added at the end of the type. Eg. `method:MyType&:getSth` or `method:void:setSth:MyType&`
 
 **Example methods definitions**
 
