@@ -69,3 +69,10 @@ Method with one inout-buffer type.
 
 C++ file: `void Class::processData(uint8_t* data, int len)`  
 Exports file: `method:void:processData:buffer[byte,inout]`
+
+***
+
+Method with one 8-elements length out-buffer type.
+
+C++ file: `void Class::processData(uint8_t data[8])`  
+Exports file: `method:void:processData:buffer[byte,out,8]`
