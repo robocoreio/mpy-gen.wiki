@@ -8,12 +8,13 @@ Currently, mpy-gen supports the following types:
 
 **Buffer type**
 
-Buffer type is a way to pass mutable arrays of elements to and out of a method. Examples are shown below.
+Buffer type is a way to pass mutable arrays of elements into and out of a method. Examples are shown below.
 
 Buffer type has one of directions:
 - in - data are passed to the native function
 - out - data are passed from the native function to the script
 - inout - data are passed in both directions.
+
 **Custom types**
 
 Currently, custom types are returned via reference, and passed via value.
